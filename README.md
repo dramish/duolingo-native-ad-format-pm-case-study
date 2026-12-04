@@ -1,5 +1,7 @@
 # Duolingo's Post-Lesson Promo: From Forced Wait to an In-Lesson Exercise
 
+<p align="center"><img src="docs/overview.png" alt="Project overview" width="100%"></p>
+
 **Ishita Bansal | Product case study | October 2026**
 
 ---
